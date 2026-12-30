@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Pokemon</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Busca Pokemones</h1>
+    </header>
+
+    <main>
+        <form id="search-form">
+            <input
+                type="text"
+                id="pokemon-name"
+                placeholder="Nombre del Pokémon"
+                aria-label="Nombre del Pokémon"
+                required
+            >
+
+            <button type="submit">Buscar</button>
+        </form>
+
+        <button id="random-button">
+            Pokémon aleatorio
+        </button>
+
+        <p id="message" role="status"></p>
+
+        <section id="pokemon-card" hidden>
+            <h2 id="name"></h2>
+
+            <img id="image" alt="">
+
+            <p id="pokemon-id"></p>
+            <p id="type"></p>
+            <p id="height"></p>
+            <p id="weight"></p>
+
+            <button id="details-button">
+                Ver más información
+            </button>
+        </section>
+
+        <dialog id="pokemon-modal">
+            <h2>Información detallada</h2>
+
+            <div id="pokemon-details"></div>
+
+            <button id="close-modal">Cerrar</button>
+        </dialog>
+    </main>
+
+</body>
+</html>
